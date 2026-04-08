@@ -13,7 +13,7 @@ def add_task(task_list):
         'Status':'Pending'
     }
     task_list.append(task)
-    return task_list
+    save_task(task_list)
 
     
 
@@ -36,5 +36,6 @@ def list_not_done_tasks():
     pass
 
 
-def save_task():
-    pass
+def save_task(task_list):
+    with open('tasks.json','w') as file:
+        json.dump(task_list,file,indent = 4)

@@ -18,7 +18,7 @@ def main():
             case 1:
                 list_all_task()
             case 2:
-                print(add_task(task_list))
+                add_task(task_list)
             case 3:
                 update_task()
             case 4:
