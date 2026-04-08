@@ -12,12 +12,13 @@ def load_task():
 
 
 def add_task(task_list):
+    time = datetime.datetime.now()
     task_desc = input("enter a task: ")
     task_id = len(task_list)+1
     task  = {
         'task_id':task_id,
         'task_description':task_desc,
-        'Added_on':str(datetime.date.today()),
+        'Added_on':time.strftime("%x %I:%M:%p"),
         'Status':'Pending'
     }
     task_list.append(task)
