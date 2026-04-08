@@ -1,6 +1,6 @@
 from task_manager import *
 def main():
-    task_list=[]
+    task_list = load_task()
     print('''
           Task Manager 2.0 
     ********************************

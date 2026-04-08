@@ -1,6 +1,14 @@
 import json
 import datetime
 
+def load_task():
+    try:
+        with open('tasks.json','r') as file:
+            return json.load(file)
+    except FileNotFoundError:
+        return []
+    except json.JSONDecodeError:
+        return [] 
 
 
 def add_task(task_list):
