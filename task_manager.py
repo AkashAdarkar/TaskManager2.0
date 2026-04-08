@@ -1,11 +1,21 @@
 import json
 import datetime
 
-def main():
-    pass
 
-def add_task():
-    pass
+
+def add_task(task_list):
+    task_desc = input("enter a task: ")
+    task_id = len(task_list)+1
+    task  = {
+        'task_id':task_id,
+        'task_description':task_desc,
+        'Added_on':str(datetime.date.today()),
+        'Status':'Pending'
+    }
+    task_list.append(task)
+    return task_list
+
+    
 
 def update_task():
     pass
@@ -16,13 +26,13 @@ def delete_task():
 def list_all_task():
     pass
 
-def list_done_task():
+def list_completed_tasks():
     pass
 
-def list_pending_task():
+def list_pending_tasks():
     pass
 
-def list_not_done_task():
+def list_not_done_tasks():
     pass
 
 

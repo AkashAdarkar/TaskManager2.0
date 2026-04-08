@@ -1,5 +1,6 @@
 from task_manager import *
 def main():
+    task_list=[]
     print('''
           Task Manager 2.0 
     ********************************
@@ -17,7 +18,7 @@ def main():
             case 1:
                 list_all_task()
             case 2:
-                add_task()
+                print(add_task(task_list))
             case 3:
                 update_task()
             case 4:
