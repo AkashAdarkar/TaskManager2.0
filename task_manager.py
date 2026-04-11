@@ -42,6 +42,7 @@ def update_task(task_list):
             task_list[task_id]['Status'] = "Pending"
             
     task_list[task_id]['updatedOn'] = time.strftime("%x %I:%M:%p")
+    save_task(task_list)
     # updated_task = input("enter updated task: ")
     # task_list[]
 
@@ -52,13 +53,18 @@ def list_all_task(task_list):
     for task in task_list:
         print(task)
 
-def list_completed_tasks():
+def list_completed_tasks(task_list):
     pass
+    
 
-def list_pending_tasks():
-    pass
+def list_pending_tasks(task_list):
+    for task in task_list:
+        if task['Status'] == "Pending":
+            print(task)
+        else:
+            print("hi")
 
-def list_not_done_tasks():
+def list_not_done_tasks(task_list):
     pass
 
 

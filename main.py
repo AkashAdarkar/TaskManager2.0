@@ -22,13 +22,13 @@ def main():
             case 3:
                 update_task(task_list)
             case 4:
-                delete_task()
+                delete_task(task_list)
             case 5:
-                list_pending_tasks()
+                list_pending_tasks(task_list)
             case 6:
-                list_completed_tasks()
+                list_completed_tasks(task_list)
             case 7:
-                list_not_done_tasks()
+                list_not_done_tasks(task_list)
             case 8:
                 break
             case _:
