@@ -31,6 +31,16 @@ def update_task(task_list):
     task_id = int(input("enter an task id: "))-1
     print(task_list[task_id]['task_description'])
     task_list[task_id]['task_description'] = input("enter updated task: ")
+
+    status = input("enter status :")
+    match status.lower():
+        case 'c' | 'completed':
+            task_list[task_id]['Status'] = "Completed"
+        case 'n' | 'not done':
+            task_list[task_id]['Status'] = "Not done"
+        case  _:
+            task_list[task_id]['Status'] = "Pending"
+            
     task_list[task_id]['updatedOn'] = time.strftime("%x %I:%M:%p")
     # updated_task = input("enter updated task: ")
     # task_list[]
