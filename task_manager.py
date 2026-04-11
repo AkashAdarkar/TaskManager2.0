@@ -54,18 +54,22 @@ def list_all_task(task_list):
         print(task)
 
 def list_completed_tasks(task_list):
-    pass
+    for task in task_list:
+        if task['Status'] == "Completed":
+            print(task)
+        
     
 
 def list_pending_tasks(task_list):
     for task in task_list:
         if task['Status'] == "Pending":
             print(task)
-        else:
-            print("hi")
+        
 
 def list_not_done_tasks(task_list):
-    pass
+    for task in task_list:
+        if task['Status'] == "Not done":
+            print(task)
 
 
 def save_task(task_list):
