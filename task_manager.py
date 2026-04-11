@@ -30,7 +30,12 @@ def update_task(task_list):
     list_all_task(task_list)
     task_id = int(input("enter an task id: "))-1
     print(task_list[task_id]['task_description'])
-    task_list[task_id]['task_description'] = input("enter updated task: ")
+    # old_task = task_list[task_id]['task_description'] 
+    new_task = input("enter updated task: ")
+    # task_list[task_id].setdefault('task_description':old_task)
+    if bool(new_task) :
+        task_list[task_id]['task_description'] = new_task
+
 
     status = input("enter status :")
     match status.lower():
