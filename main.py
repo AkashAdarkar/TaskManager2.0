@@ -16,11 +16,11 @@ def main():
         option = int(input("Enter an option: "))
         match option:
             case 1:
-                list_all_task()
+                list_all_task(task_list)
             case 2:
                 add_task(task_list)
             case 3:
-                update_task()
+                update_task(task_list)
             case 4:
                 delete_task()
             case 5:

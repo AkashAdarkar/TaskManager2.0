@@ -11,8 +11,8 @@ def load_task():
         return [] 
 
 
+time = datetime.datetime.now()
 def add_task(task_list):
-    time = datetime.datetime.now()
     task_desc = input("enter a task: ")
     task_id = len(task_list)+1
     task  = {
@@ -26,14 +26,21 @@ def add_task(task_list):
 
     
 
-def update_task():
-    pass
+def update_task(task_list):
+    list_all_task(task_list)
+    task_id = int(input("enter an task id: "))-1
+    print(task_list[task_id]['task_description'])
+    task_list[task_id]['task_description'] = input("enter updated task: ")
+    task_list[task_id]['updatedOn'] = time.strftime("%x %I:%M:%p")
+    # updated_task = input("enter updated task: ")
+    # task_list[]
 
 def delete_task():
     pass
 
-def list_all_task():
-    pass
+def list_all_task(task_list):
+    for task in task_list:
+        print(task)
 
 def list_completed_tasks():
     pass
