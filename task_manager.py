@@ -51,8 +51,13 @@ def update_task(task_list):
     # updated_task = input("enter updated task: ")
     # task_list[]
 
-def delete_task():
-    pass
+def delete_task(task_list):
+    list_all_task(task_list)
+    opt = int(input("enter a option"))-1
+    task_list.pop(opt)
+    for i,task in enumerate(task_list):
+        task['task_id'] = i+1
+    save_task(task_list)
 
 def list_all_task(task_list):
     for task in task_list:
